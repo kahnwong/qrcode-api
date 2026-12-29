@@ -69,6 +69,8 @@ github.com/jinzhu/inflection v1.0.0 h1:K317FqzuhWc8YvSVlFMCCUb36O/S9MCKRDI7QkRKD
 github.com/jinzhu/inflection v1.0.0/go.mod h1:h+uFLlag+Qp1Va5pdKtLDYj+kHp5pxUVkryuEj+Srlc=
 github.com/kahnwong/sqlite-base v0.0.0-20261023121349-9f851ab7079f h1:FCVWwSJMsj5QMvET2olcnv975xoEU1rJ3ToTLc7LNj4=
 github.com/kahnwong/sqlite-base v0.0.0-20261023121349-9f851ab7079f/go.mod h1:B8xDZPO6/euuByXPIKLhEHdoOhWDQiEhodmf/k1HQeE=
+github.com/kahnwong/sqlite-base v0.0.0-20261229051809-3cf15effc72d h1:zoZ6q7TMuphCwQIGF+z3sLNhqNTcLy5YffQ/b7rZtTY=
+github.com/kahnwong/sqlite-base v0.0.0-20261229051809-3cf15effc72d/go.mod h1:5T2jHTVnpl/h0UCVK9XoUN9dW8kLlHEpOmBAu0WJFws=
 github.com/klauspost/compress v1.20.3 h1:zWNoFqq/lSuYQRim3dUXlXeA0IqwuZGicdG5ZTfY5j4=
 github.com/klauspost/compress v1.20.3/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/klauspost/compress v1.21.0 h1:sGk6j2IOVftytfzKQhHFlCqk29knNsn5S4tp4k0vNGw=
