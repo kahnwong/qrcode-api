@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/gofiber/fiber/v3 v3.8.0
-	github.com/kahnwong/sqlite-base v0.0.0-20261229051809-3cf15effc72d
+	github.com/kahnwong/sqlite-base v0.0.0-20270101044604-5c36e463612c
 	github.com/nfnt/resize v0.0.0-20180221191011-83c6a9932646
 	github.com/rs/zerolog v1.35.1
 	github.com/samber/slog-fiber v1.22.2
